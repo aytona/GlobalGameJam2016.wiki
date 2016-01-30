@@ -1,3 +1,4 @@
+In Game
 - Left stick to move, holding up will make the character fly if they have the ability
 - Right stick to aim the teleporter
 - X button to jump

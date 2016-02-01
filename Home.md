@@ -3,8 +3,8 @@ Welcome to the GBCGameJam2016 wiki!
 
 This game was created by:
 
-Safa Iseri
+Safa Iseri - 3D Modeller
 
-Christopher Aytona
+Christopher Aytona - Programmer
 
-Carlo Albino
+Carlo Albino - Programmer

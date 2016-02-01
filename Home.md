@@ -7,4 +7,4 @@ Safa Iseri - 3D Modeller
 
 Christopher Aytona - Programmer
 
-Carlo Albino - Programmer
+Carlo Albino - Programmer / Level Designer
